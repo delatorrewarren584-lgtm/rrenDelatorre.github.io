@@ -1,0 +1,20 @@
+package Java;
+import java.util.Scanner;
+public class VariablesAndDataTypes {
+
+    public static void main(String[] args) {
+        float numOne;
+        float numTwo;
+        float result;
+        Scanner s = new Scanner(System.in);
+
+        System.out.print("Enter a first number");
+        numOne = s.nextFloat();
+
+        System.out.println("Enter Second number");
+        numTwo = s.nextFloat();
+
+        result = numOne * numTwo;
+
+        System.out.println();
+        System.out.println( numOne + "*" + numTwo + "=" + result);
